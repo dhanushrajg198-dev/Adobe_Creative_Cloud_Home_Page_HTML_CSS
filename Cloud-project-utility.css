@@ -1,0 +1,157 @@
+.flex {
+  display: flex;
+}
+
+.button-container {
+  & .button {
+    border: 2px solid #3b63fb;
+    border-radius: 16px;
+    font-family: sans-serif;
+    padding: 10px 20px;
+    font-weight: 700;
+    font-size: 16px;
+    color: white;
+    background-color: #3b63fb;
+    text-decoration: none;
+    text-wrap: nowrap;
+  }
+
+  & .button:hover {
+    border: 2px solid blue;
+    background-color: blue;
+  }
+}
+
+.size {
+  width: 55px;
+  height: 55px;
+}
+
+.product_info {
+  flex-wrap: nowrap;
+  text-wrap: nowrap;
+  color: white;
+  padding: 7px 18px 8px;
+  border-radius: 20px;
+  background-color: transparent;
+  border: 2px solid white;
+}
+
+.products_place {
+  margin-top: 30px;
+  & a {
+    text-decoration: none;
+    font-weight: 600;
+  }
+}
+
+.products_para {
+  width: 263.29px;
+  color: white;
+  font-size: 22px;
+}
+
+.item_position {
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  margin: 20px 0px 0px;
+}
+.product_title {
+  color: white;
+  text-align: start;
+  justify-content: start;
+  align-items: center;
+  flex-direction: column;
+  font-weight: 600;
+}
+
+.photo_position {
+  width: 280px;
+  height: 117px;
+}
+
+.transaction {
+  margin: 0px 16px 16px;
+  & .just_in_line {
+    flex-direction: row;
+    gap: 10px;
+    color: grey;
+
+    & .lock {
+      font-size: 22px;
+    }
+    & .secure {
+      font-size: 12px;
+    }
+  }
+}
+
+.credits {
+  color: blue;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 16px;
+}
+
+.membership_bg {
+  gap: 10px;
+  background: white;
+  border-radius: 16px;
+}
+
+.membership_info {
+  padding: 40px;
+}
+
+.membership_heading {
+  font-size: 18px;
+}
+
+.list_row {
+  margin-bottom: 18px;
+  list-style: none;
+  margin-top: 18px;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.click_me {
+  font-weight: 700;
+  color: black;
+}
+
+.footer_menu {
+  font-weight: 600;
+  color: #505050;
+  font-size: 14px;
+  padding: 12px 0px;
+  margin: 0px 32px;
+  text-wrap: wrap;
+}
+
+.menu_list {
+  list-style: none;
+}
+
+.menu_detail {
+  list-style: none;
+  line-height: 30px;
+}
+
+.menu_item {
+  color: #292929;
+  text-decoration: none;
+  font-size: 12px;
+  margin: 0px 16px;
+  padding: 0px 16px;
+  text-wrap: nowrap;
+}
+
+.menu_item:hover {
+  color: rgb(39, 77, 234);
+}
+
+.featured_img {
+  width: 25px;
+  height: 24.5px;
+}
